@@ -1,0 +1,56 @@
+/* Màu chủ đạo cam giống trong hình */
+:root {
+    --main-orange: #d35400;
+}
+
+body {
+    background-color: #f8f9fa; /* Màu nền xám nhạt */
+    font-family: Arial, sans-serif;
+}
+
+.main-wrapper {
+    max-width: 1000px;
+    border: 1px solid #ddd;
+}
+
+.text-orange {
+    color: var(--main-orange) !important;
+}
+
+/* Style cho thanh điều hướng */
+.nav-link {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid var(--main-orange);
+}
+
+.nav-link i {
+    margin-right: 5px;
+}
+
+/* Khung hình có đường gạch đứt (Dashed border) */
+.img-frame {
+    padding: 10px;
+    border: 1px dashed #ccc;
+    background-color: #fff;
+    display: inline-block;
+    width: 100%;
+}
+
+.img-frame img {
+    width: 100%;
+    height: auto;
+}
+
+/* Chỉnh khoảng cách dòng cho text */
+p {
+    line-height: 1.5;
+}
+
+hr {
+    border-top: 1px solid #eee;
+    opacity: 1;
+}
